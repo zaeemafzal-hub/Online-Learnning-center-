@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile page</title>
+
+    <link rel="stylesheet" href="poc.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="allcourse.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Martel+Sans&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Overlock:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Spline+Sans:wght@300..700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="max-w-[100%] max-h-[100%]  bg-[#f7f9fa]">
+
+        <div class="main flex  ">
+            <img src="assets/allcourses/web.png" id="Toggle1" alt="" class="absolute top-9 left-10 opacity-50  w-[23px] h-[23px]">
+
+            <div id="Sidebar"
+                class="sidebar pb-3 bg-[#FFFFFF] pr-10 pl-10  max-w-[240px] max-h-[930px] font-[Inter]   ">
+                <div class="head flex relative items-center gap-2 justify-items-center mt-6 mb-8">
+                    <img src="assets/allcourses/web.png" id="Toggle" alt=""
+                        class="absolute top-3 -right-6  w-[23px] h-[23px]">
+                    <img src="assets/signuppage/Logo.png" alt="">
+                    <h1 class="text-lg font-extrabold text-[#335EF7] ">COURSUE</h1>
+                </div>
+                <div class="menu mb-3 ">
+                    <h1 class="mb-6">COURSES</h1>
+                    <div class="dropdown">
+                        <div class="flex gap-2 text-[#335EF7]">
+                            <img src="assets/allcourses/folder-open.png" alt="" width="16px" height="16px">
+                            <select name="allcourses" class="bg-white border-0 focus:outline-none focus:ring-0 ">
+                                <option class=" text-black" value="All Courses">All Courses</option>
+                                <option class=" text-black" value="General English">General English</option>
+                                <option class=" text-black" value="IELTS">IELTS</option>
+                                <option class=" text-black" value="Pronunciation">Pronunciation</option>
+                                <option class=" text-black" value="English for Leisure">English for Leisure</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer font-medium text-lg  mt-100 ">
+                    <h1 class="">SETTINGS</h1>
+                    <div class="options flex gap-3 mt-4 items-center">
+                        <img src="assets/allcourses/setting-2.png" class="w-[16px] h-[16px]" alt="">
+                        <h1>Settings</h1>
+                    </div>
+                    <div class="option2  flex gap-3 mt-2 items-center">
+                        <img src="assets/allcourses/logout.png" class="w-[16px] h-[16px]" alt="">
+                        <h1>Logout</h1>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class=" p-2 mx-auto">
+
+                <div
+                    class="navbar shadow-2xl mt-2 max-h-[70px] max-w-[1000px] bg-[#FFFFFF] rounded-lg p-2 mr-3 flex justify-between ml-3 content-center  ">
+                    <h1 class="pl-3 font-medium text-lg content-center">All Courses</h1>
+                    <dic class="icons gap-2 p-5 flex content-center items-center">
+                        <div class="bg-[#f2f2f2] rounded-full w-[40px] h-[40px] content-center items-center">
+
+                            <img src="assets/allcourses/customer-support.png" alt="" class="pl-2">
+                        </div>
+
+                        <div class="bg-[#f2f2f2] rounded-full w-[40px] h-[40px] content-center items-center">
+
+                            <img src="assets/allcourses/discord.png" alt="" class="pl-2">
+                        </div>
+
+                        <div class="bg-[#f2f2f2] rounded-full w-[40px] h-[40px] content-center items-center">
+
+                            <img src="assets/allcourses/Profile.png" alt="" class="">
+                        </div>
+
+                        <div class="bg-[#f0f3f0] rounded-full w-[40px] h-[40px] content-center items-center">
+
+                            <img id="" src="assets/allcourses/toggle-off.png" alt=""
+                                class=" w-[30px] ml-1 items-center h-[30px] ">
+                        </div>
+                    </dic>
+                </div>
+
+                <div
+                    class="editprofile mr-3 mt-6 ml-3 p-3 rounded-2xl shadow-lg bg-white  font-[Inter]  max-w-[1000px] max-h-[700px]">
+                    <h1 class="font-[Inter] p-3 mb-3 font-semibold text-2xl">Edit Profile</h1>
+                    <hr class="text-gray-200">
+                    <div
+                        class="box mt-3 p-3 mb-3 flex max-lg:flex-col max-lg:items-start  gap-x-40 content-center items-center">
+                        <div class="txt text-left ">
+                            <h1 class="font-semibold text-xl">Change Avatar</h1>
+                            <p class="font-normal text-wrap text-base text-[#80868B]">Choose your best picture <br> that
+                                represent you
+                            </p>
+                        </div>
+                        <div class="img flex content-center items-center mt-2">
+                            <img src="assets/allcourses/Profile (1).png" alt="" class="inline-block w-[64px] h-[64px] ">
+                            <img src="assets/allcourses/Profile (2).png" alt="" class="inline-block w-[64px] h-[64px] ">
+                            <img src="assets/allcourses/Profile (3).png" alt="" class="inline-block w-[64px] h-[64px] ">
+                            <img src="assets/allcourses/Profile (4).png" alt="" class="inline-block w-[64px] h-[64px] ">
+                            <img src="assets/allcourses/Profile (5).png" alt="" class="inline-block w-[78px] h-[78px] ">
+                        </div>
+
+                    </div>
+                    <div class="txt2 mt-3 p-3">
+                        <h1 class="font-semibold text-xl">Change Password</h1>
+                        <p class="font-normal text-base mt-2 text-[#80868B]">Lorem Ipsum is simply dummy text of the
+                            printing
+                            and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since
+                            the 1500s, when an unknown printer took a galley.</p>
+                    </div>
+                    <div class="box2 mt-3 p-3 flex max-lg:flex-col justify-between">
+                        <div class="txt3">
+                            <h1 class="font-semibold text-xl">Send Email</h1>
+                            <p class="font-normal text-base text-[#80868B]">This will help us to verified that this is
+                                really you</p>
+                        </div>
+                        <div class="placeholder max-lg:mt-3 justify-items-end items-center content-center ">
+                            <input type="email" class="w-[455px]  border-gray-400 p-2  border rounded-lg"
+                                placeholder="amzohaibaslam@gmail.com">
+                            <button type="submit"
+                                class="font-semibold mt-3  flex  p-2 rounded-lg pr-5 pl-5 text-sm shadow-sm  text-white bg-[#335EF7]">Send
+                                Reset Code <img src="assets/allcourses/right.png" alt="" class=""></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="allcourse.js"></script>
+</body>
